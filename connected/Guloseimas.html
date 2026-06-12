@@ -1,0 +1,98 @@
+<!DOCTYPE HTML>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="initial-scale=1.5" />
+  <head>
+    
+    <style> 
+a {
+  text-decoration: none;
+  color: white;
+}
+
+#thediv{
+  margin: auto;
+  font-size: 20px;
+  background-color: #069;
+  font-weight: 600;
+  border-radius: 6px;
+  width: 90px;
+  padding: 10px;
+  text-align: center;
+}
+
+
+.tamanhos {
+  
+  border-block: 5px;
+  border-color: orange;
+  width: 120px;
+  height: 60px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  background-color: rgb(20, 20, 20);
+  border-radius: 6px;
+}
+
+.burgerSizes {
+  display: inline-block;
+  margin-inline: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+body {
+  background-color: rgb(20, 20, 20);
+  color: white;
+  margin: auto;
+  width: 80%;
+  font-size: 20px;
+}
+
+.titulos {
+color: orange;
+text-align: center; }
+
+
+
+    </style>
+    
+    <script>
+
+const Noodle = { 
+Big: "The big Noodle costs <u>15R$</u>",
+Medium: "The medium Noodle costs <u>12R$</u>",
+Small: "The small Noodle costs <u>8R$</u>" }
+
+
+
+const ABC = {
+Big: function BigNoodle() { y.innerHTML= Noodle.Big },
+Medium: function MediumNoodle() { y.innerHTML= Noodle.Medium },
+Small: function SmallNoodle() { y.innerHTML= Noodle.Small }}
+
+function main() {
+  window.location.href = "Main.html";
+}
+</script>
+    
+  </head>
+  <body>
+
+<h1 class="titulos"> Noodles </h1>
+
+<div class="burgerSizes">
+
+<button class="tamanhos" onclick="ABC.Big()"> Big</button>
+<button class="tamanhos" onclick="ABC.Medium()">Medium</button>
+<button class="tamanhos" onclick="ABC.Small()"> Small</button>
+</div>
+<br>
+
+<div id="y" style="text-align: center">...</div>
+
+<br>
+<div id="thediv" onclick="main()">  Main </div>
+  </body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefas do dia a dia</title>
+
+    <style>
+
+body{
+    background-color: #161a25;
+    color: white;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 320px;
+    margin: auto;
+    width: 75%;
+    gap: 20px;
+}
+
+.times{
+    font-size: 20px;
+    background-color: rgb(20,20,20);
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.times h2{
+    width: 300px;
+    text-align: center;
+}
+
+.boxes{
+    margin-bottom: 5px;
+}
+
+.boxes:hover{
+    color: yellow;
+}
+
+input[type='checkbox']{
+    transform: scale(1.6);
+}
+
+input:checked + .boxes-texto{
+    color: gray;
+    text-decoration: line-through;
+}
+
+.studyButton{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    width: 200px;
+    height: 30px;
+    font-size: 17px;    
+    border: none;
+    border-radius: 8px;
+} /*button*/
+
+#toStudy{
+    display: none;
+    font-size: 20px;
+}
+
+#toStudy #title{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 50px 0px 10px 0px;
+}
+
+#hiddenContent {
+    display: grid;
+    grid-template-columns: 320px;
+    margin: auto;
+    width: 75%;
+    gap: 20px;
+}
+
+#hiddenContent .box{
+    background-color: rgb(20,20,20);
+    border:  2px solid white;
+    border-radius: 8px;
+    padding: 20px 10px;
+}
+
+</style>
+
+</head>
+<body>
+
+    <h1 style="text-align: center;">things i need to do on free days</h1>
+
+    <div class="content">
+
+<div class="times">
+<h2>morning chores</h2>
+
+<div class="boxes">
+<input type="checkbox" id="to-do1">
+<label class="boxes-texto" for="to-do1">make your bed</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do2">
+<label class="boxes-texto" for="to-do2">thank God</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do3">
+<label class="boxes-texto" for="to-do3">wash face</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do4">
+<label class="boxes-texto" for="to-do4">brush teeth</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do5">
+<label class="boxes-texto" for="to-do5">make coffee</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do6">
+<label class="boxes-texto" for="to-do6">water intake</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do7">
+<label class="boxes-texto" for="to-do7">duolingo</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do8">
+<label class="boxes-texto" for="to-do8">food out</label>
+</div>
+
+<div class="boxes">
+<input type="checkbox" id="to-do9">
+<label class="boxes-texto" for="to-do9">wash clothes</label>
+</div>
+
+
+
+</div>
+<!--style="background-image: url('images/morning.jpg'); background-size: 500px;"-->
+
+<div class="times">
+<h2>noon chores</h2>
+
+<div class="boxes">
+<input type="checkbox" id="1.2" >
+<label class="boxes-texto" for="1.2">lunch time</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="2.2">
+<label class="boxes-texto" for="2.2">brush teeth</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="3.2">
+<label class="boxes-texto" for="3.2">water intake</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="4.2">
+<label class="boxes-texto" for="4.2">studies</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="5.2">
+<label class="boxes-texto" for="5.2">stretch</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="6.2">
+<label class="boxes-texto" for="6.2">warm up</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="7.2">
+<label class="boxes-texto" for="7.2">bath</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="8.2">
+<label class="boxes-texto" for="8.2">table</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="9.2">
+<label class="boxes-texto" for="9.2">sweep / mop</label>
+</div>
+</div>
+<!-- style="background-image: url('/images/afternoon.jpg'); background-size: 470px;"-->
+
+<div class="times">
+<h2>night chores</h2>
+
+<div class="boxes">
+<input type="checkbox" id="1.3">
+<label class="boxes-texto" for="1.3">bible / bibleproject</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="2.3">
+<label class="boxes-texto" for="2.3">sink</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="3.3">
+<label class="boxes-texto" for="3.3">dinner</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="4.3">
+<label class="boxes-texto" for="4.3">brush teeth</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="5.3">
+<label class="boxes-texto" for="5.3">duocards</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="6.3">
+<label class="boxes-texto" for="6.3">books</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="7.3">
+<label class="boxes-texto" for="7.3">berserk</label>
+</div>
+</div>
+<!-- style="background-image: url('/images/night.jpg'); background-size: 500px;" -->
+
+    </div>
+
+
+<button class="studyButton" onclick="openStudy()"> what to study </button>
+
+    <div id="toStudy">
+
+        <div id="title"> what to study: </div>
+
+<div id="hiddenContent">
+
+
+<div class="box">
+    <h2 style="text-align: center;"> Tec. Informação</h2>
+
+<div class="boxes">
+<input type="checkbox" id="Js">
+<label class="boxes-texto" for="Js">JavaScript</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="SQL">
+<label class="boxes-texto" for="SQL">SQL</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="M.H">
+<label class="boxes-texto" for="M.H">manutenção de hardware</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="Logica">
+<label class="boxes-texto" for="Logica">lógica</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="idiomas">
+<label class="boxes-texto" for="idiomas">idiomas</label>
+</div>
+
+</div>
+
+<div class="box">
+    <h2 style="text-align: center;">Pessoal</h2>
+
+    <div class="boxes">
+<input type="checkbox" id="eng. auto">
+<label class="boxes-texto" for="eng. auto">engenharia automotiva</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="boxe">
+<label class="boxes-texto" for="boxe">boxe</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="mt">
+<label class="boxes-texto" for="mt">muay thai</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="culinária">
+<label class="boxes-texto" for="culinária">culinária</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="musica">
+<label class="boxes-texto" for='musica'>música</label>
+</div>
+
+</div>
+
+<div class="box">
+    <h2 style="text-align: center;">Espiritual</h2>
+
+<div class="boxes">
+<input type="checkbox" id="bible">
+<label class="boxes-texto" for="bible">bíblia</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="meditacao">
+<label class="boxes-texto" for="meditacao">meditação</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="attention">
+<label class="boxes-texto" for="attention">atenção e memorização</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="history">
+<label class="boxes-texto" for="history">história</label>
+</div>
+<div class="boxes">
+<input type="checkbox" id="artes">
+<label class="boxes-texto" for="artes">artes</label>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<button class="studyButton" onclick="closeStudy()" style="display: none;"> close what to study </button>
+
+<!-- end -->
+<!--
+mano como eu vou fazer isso?
+tenho que add value 1 to JS label, getElement and put in array or block and sum it if it's selected
+-->
+
+<script>
+
+const button1 = document.getElementsByClassName('studyButton')[0];
+const button2 = document.getElementsByClassName('studyButton')[1];
+const toStudy = document.getElementById('toStudy');
+
+function openStudy() {
+    toStudy.style.display = 'grid';
+    button1.style.display = 'none';
+    button2.style.display = 'flex';
+}
+
+function closeStudy() {
+    toStudy.style.display = 'none';
+    button1.style.display = 'flex';
+    button2.style.display = 'none';
+}
+
+</script>
+
+</body>
+</html>

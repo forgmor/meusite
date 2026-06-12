@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+
+<style>
+body{
+    background-color: #333;
+    color: white;
+}
+
+#content{
+    margin: 20px 0;
+    display: grid;
+    grid-template-columns: 29% 70%;
+    gap: 1%;
+}
+
+#mainContent {
+    background-color: red;
+    padding:  0 1%;
+}
+#mainContent #about{
+    background-color: blue;
+    text-align: center;     }
+#mainContent #block{
+    background-color: white;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    gap: 10% 3%;
+    margin: auto;
+    justify-content: center;   }
+#mainContent button{
+    width: 100%;    }
+
+#sideBar{
+    background-color: green;
+}
+#sideBar #about{
+    text-align: center;     }
+
+#title{
+    color: yellow;
+    font-size: 50px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#subtitle{
+    color: yellow;
+    text-align: center;
+    font-size: 20px;
+}
+
+</style>
+
+<script>
+
+</script>
+
+</head>
+<body>
+    
+    <div id="title">To Do list</div>
+    <div id="subtitle"> This is my website to remember what i have to do because my memory is bad </div>
+
+
+    <div id="content">
+
+    <div id="sideBar">
+        <h2 id="about">here is your navigation tab</h2>
+<nav>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/services">Services</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+</nav>
+
+    </div>
+
+    <div id="mainContent">
+<h1 id="about">here is your main page</h1>
+<div id="block">
+<a href="/school.htm"><button>school day</button></a>
+<a href="/ferias.htm"><button>free day</button></a>
+<button>weekend</button> <br> <br>
+<a href="casa.htm"><button>casa</button></a>
+<a href=""><button>escola</button></a>
+
+</div>
+    </div>
+
+</body>
+</html>

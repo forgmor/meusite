@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+    <head>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <meta name="viewport" content="initial-scale=300" />
+
+        <title>Tudo do HTML</title> 
+
+
+<Style>
+
+body{
+    background-color: rgb(20,20,20);
+    color: white;
+    margin: 5% 10%;
+    padding: 2%;
+    border: 2px solid orange;
+}
+
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: orange;
+    text-decoration: underline;
+}
+
+
+a{
+    text-decoration: none;
+    color: yellow;
+}
+
+
+button{
+    background-color: rgb(20, 20, 20);
+    color: white;
+    border: 2px solid orange;
+    padding: 10px 20px;
+    margin: 0% 40%;
+    text-align: center;
+}
+
+</Style>
+
+
+</head>
+
+
+<body>
+
+<h2>Sobre os Elementos do HTML e suas funcionalidades</h2>
+
+<p id="1p">
+No HTML, existem as <a href=
+"https://www.w3schools.com/tags/default.asp" title="todas as tags">
+ tags</a>, que servem de instruções que informam ao navegador como
+  formatar o texto e estruturar o conteúdo de uma página da web.
+</p> <hr>
+
+
+
+<p id="2p">
+Dentro das Tags, existem os <a href=
+"https://www.w3schools.com/tags/ref_attributes.asp"    title="todos os attributes"> atributos</a>,
+palavras especiais que controlam o comportamento de um elemento HTML,
+ fornecendo informações adicionais sobre ele.
+
+</p><hr>
+
+
+
+<p id="exemplos">
+    <h3>Exemplos de tags:</h3>
+<div> essa div vai ser como uma tabela do Exel, do lado direito, haverá algumas tags,
+    como botão, inputs, não sei o que mais. Do lado esquerdo, haverá alguns atributos formatando
+    as tags. <br> <br>
+    <u>Haverá tags padrão e tags personalizadas nessa tabela.</u>
+</div>
+</p> <br>
+
+
+<button id="mainbutton" onclick="mainbutton()" title="página principal"> Main Menu </button>
+
+<script>
+    function mainbutton() {
+        window.location.href = "Main.html";
+        //mande o usuário para Main.html
+    }
+</script>
+</body>
+
+
+</html>

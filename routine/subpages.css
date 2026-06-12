@@ -1,0 +1,87 @@
+
+body{
+    background-color: rgb(20,20,30);
+    color: white;
+    /*
+    background-color: rgb(14, 17, 31);  
+    background-color: rgb(14, 14, 14);  */
+
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    margin: auto;
+    width: 95%;
+    gap: 4%;
+    padding: 0 20px;
+}
+
+#hiddenContent {
+    display: none;
+    grid-template-columns: 30% 30% 30%;
+    margin: auto;
+    width: 95%;
+    gap: 4%;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+
+
+
+
+
+.times{
+    margin: auto;
+    width: 100%;
+    font-size: 20px;
+    background-color: rgb(30,30,40);
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 10px;
+    /*text-shadow: 5px 10px 15px red; -- que eu tinha feito*/
+    text-shadow:  1px 0 black, 0 1px black, 0 0 1px black, 0 0 1px black; 
+    /* sei la mano
+    eu fui escrevendo por cima do que o google me deu fds kkkk */
+}
+
+h2{
+    text-align: center; 
+}
+
+.labels{ display: grid; grid-template-columns: 10% 80%; align-items: center; margin-top: 8px; }
+
+input[type="checkbox"] {
+  width: 20px; /* Set your desired width */
+  height: 18px; /* Set your desired height */
+}
+
+button{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 200px;
+    height: 30px;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#buttonhold{
+    display: block;
+    justify-self: center;
+}
+
+
+
+
+
+.labels:hover{
+    color: yellow;}
+input[type='checkbox']{
+    transform: scale(1.6);}
+input:checked + label{
+    color: gray;
+    text-decoration: line-through;}
+
+
